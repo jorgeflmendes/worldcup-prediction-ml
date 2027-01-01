@@ -16,10 +16,10 @@
 </p>
 
 <p align="center">
-  <a href="#overview">Overview</a> Â·
-  <a href="#performance-benchmark">Benchmarks</a> Â·
-  <a href="#2026-world-cup-prediction">2026 forecast</a> Â·
-  <a href="#architecture">Architecture</a> Â·
+  <a href="#overview">Overview</a> ·
+  <a href="#performance-benchmark">Benchmarks</a> ·
+  <a href="#2026-world-cup-prediction">2026 forecast</a> ·
+  <a href="#architecture">Architecture</a> ·
   <a href="#getting-started">Getting started</a>
 </p>
 
@@ -32,10 +32,10 @@
 
 ## Key features
 
-- **Walk-forward validation** â€” chronological separation of training and evaluation windows with zero future data leakage.
-- **Pre-match feature engineering** â€” Exponential Moving Averages (EMA) for tactical match stats, head-to-head history, and World Football Elo ratings with goal-margin multipliers.
-- **Gradient boosting models** â€” regularized multiclass `HistGradientBoosting` classifier with early stopping and validation splits, plus optional XGBoost/LightGBM/CatBoost extras.
-- **Monte Carlo tournament simulation** â€” full bracket simulation including extra-time logic, fair-play tiebreakers, and 100,000 parallel tournament runs.
+- **Walk-forward validation** — chronological separation of training and evaluation windows with zero future data leakage.
+- **Pre-match feature engineering** — Exponential Moving Averages (EMA) for tactical match stats, head-to-head history, and World Football Elo ratings with goal-margin multipliers.
+- **Gradient boosting models** — regularized multiclass `HistGradientBoosting` classifier with early stopping and validation splits, plus optional XGBoost/LightGBM/CatBoost extras.
+- **Monte Carlo tournament simulation** — full bracket simulation including extra-time logic, fair-play tiebreakers, and 100,000 parallel tournament runs.
 
 ## Performance benchmark
 
@@ -55,9 +55,9 @@ Models are evaluated via chronological walk-forward validation on the 2018 and 2
 
 Across 100,000 simulated tournament runs using `squad_hist_gb_classifier` (pre-match knowledge cutoff: **June 10, 2026**):
 
-1. **Spain** â€” **18.3%** title probability (95% CI: 18.0%â€“18.5%)
-2. **Argentina** â€” **12.6%** title probability (95% CI: 12.3%â€“12.8%)
-3. **France** â€” **8.8%** title probability (95% CI: 8.6%â€“9.0%)
+1. **Spain** — **18.3%** title probability (95% CI: 18.0%–18.5%)
+2. **Argentina** — **12.6%** title probability (95% CI: 12.3%–12.8%)
+3. **France** — **8.8%** title probability (95% CI: 8.6%–9.0%)
 
 ## Architecture
 
@@ -80,7 +80,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for module boundaries and evalu
 
 ## Tech stack
 
-- **Python 3.10+** (tested on 3.10â€“3.12)
+- **Python 3.10+** (tested on 3.10–3.12)
 - **scikit-learn**, **XGBoost**, **LightGBM**
 - **pandas**, **NumPy**
 - **pytest**
