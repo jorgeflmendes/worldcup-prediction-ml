@@ -1,8 +1,8 @@
 # WorldCup2026
 
-> Machine Learning framework for deterministic football simulation and predictive analytics.
+> Probabilistic FIFA World Cup forecasting and Monte Carlo tournament simulation framework.
 
-[![CI](https://img.shields.io/badge/CI-publication%20checks-lightgrey)](.github/workflows/ci.yml)
+[![Tests](https://github.com/jorgeflmendes/worldcup-prediction-ml/actions/workflows/tests.yml/badge.svg)](https://github.com/jorgeflmendes/worldcup-prediction-ml/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -71,7 +71,7 @@ graph TD;
 For deep boundary explanations and system constraints, please reference `docs/ARCHITECTURE.md`.
 
 ## Tech Stack
-- **Python 3.12**
+- **Python 3.10+** (tested on 3.10–3.12)
 - **Scikit-Learn**
 - **XGBoost / LightGBM**
 - **Pandas / NumPy**
@@ -82,7 +82,6 @@ For deep boundary explanations and system constraints, please reference `docs/AR
 .
 |-- artifacts/        # Curated metrics, forecast, and registry
 |-- docs/             # Architecture and security manuals
-|-- scripts/          # Repository hygiene and CI utilities
 |-- src/worldcup2026/ # Data pipeline, models, evaluation, and simulation
 |-- tests/            # Behavioral and temporal-data unit tests
 `-- README.md
